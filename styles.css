@@ -89,6 +89,7 @@ h2 em { color: var(--green); }
 .language-list > span { display: block; margin-bottom: 8px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
 .language-list ul { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
 .language-list li { padding: 5px 10px; color: var(--forest); border: 1px solid #d5dfd1; background: #fffefa; font-size: 10px; }
+.language-list p { margin: 9px 0 0; color: var(--muted); font-size: 10px; }
 
 .leadership-section { background: var(--paper); }
 .leadership-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 70px; }
