@@ -85,6 +85,18 @@ h2 em { color: var(--green); }
 .welcome-verse > span { position: absolute; top: 2px; right: 15px; color: #789a6a; font-family: var(--serif); font-size: 45px; }
 .welcome-verse p { margin: 0 0 8px; font-family: var(--serif); font-size: 14px; line-height: 1.5; }
 .welcome-verse small { color: #c3d6af; font-size: 8px; letter-spacing: .13em; }
+.language-list { margin: 0 0 22px; }
+.language-list > span { display: block; margin-bottom: 8px; color: var(--muted); font-size: 10px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.language-list ul { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.language-list li { padding: 5px 10px; color: var(--forest); border: 1px solid #d5dfd1; background: #fffefa; font-size: 10px; }
+
+.leadership-section { background: var(--paper); }
+.leadership-inner { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 70px; }
+.leadership-inner h2 em { color: var(--green); }
+.leadership-note { display: flex; align-items: flex-start; gap: 17px; padding: 27px; border: 1px solid var(--line); background: var(--cream); }
+.leadership-mark { display: grid; width: 38px; height: 38px; flex: 0 0 38px; place-items: center; color: white; border-radius: 50%; background: var(--green); }
+.leadership-note h3 { margin: 0 0 7px; color: var(--forest); font-family: var(--serif); font-size: 20px; font-weight: 500; }
+.leadership-note p { margin: 0; color: var(--muted); font-size: 12px; }
 
 .gather { background: var(--paper); }
 .heading-row { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 38px; }
@@ -99,6 +111,14 @@ h2 em { color: var(--green); }
 .gather-card > p:not(.card-kicker) { max-width: 290px; margin: 10px 0 0; color: var(--muted); font-size: 12px; }
 .arrow-link { position: absolute; right: 28px; bottom: 28px; color: var(--green); font-size: 18px; text-decoration: none; }
 .arrow-link:hover { transform: translate(2px,-2px); }
+.events-section { background: var(--cream); }
+.event-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 12px; }
+.event-card { display: flex; min-height: 270px; flex-direction: column; align-items: flex-start; padding: 24px; border: 1px solid var(--line); background: var(--paper); }
+.event-label { margin-bottom: 13px; color: var(--green); font-size: 9px; font-weight: 700; letter-spacing: .12em; }
+.event-card h3 { margin: 0; color: var(--forest); font-family: var(--serif); font-size: 23px; font-weight: 500; line-height: 1.25; }
+.event-card p { margin: 11px 0 16px; color: var(--muted); font-size: 12px; }
+.event-detail { margin-top: auto; margin-bottom: 13px; color: #78857a; font-size: 10px; }
+.event-card .text-link { font-size: 10px; }
 
 .bible-section { color: #eff5eb; background: var(--forest); }
 .bible-heading { text-align: center; }
@@ -154,6 +174,13 @@ h2 em { color: var(--green); }
 .song-note { margin: 18px 0 0; color: var(--muted); font-size: 10px; }
 
 .message-section { background: var(--cream); }
+.connection-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.connection-card { padding: 27px; border: 1px solid var(--line); background: var(--paper); }
+.connection-icon { display: grid; width: 39px; height: 39px; place-items: center; margin-bottom: 18px; color: var(--green); border-radius: 50%; background: #edf2e8; font-size: 19px; }
+.connection-card .card-kicker { margin-bottom: 7px; }
+.connection-card h3 { margin: 0; color: var(--forest); font-family: var(--serif); font-size: 23px; font-weight: 500; }
+.connection-card > p:not(.card-kicker) { max-width: 430px; margin: 10px 0 16px; color: var(--muted); font-size: 12px; }
+.connection-card .text-link { font-size: 10px; }
 .message-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 82px; }
 .message-image { position: relative; height: 350px; }
 .image-tag { position: absolute; left: 0; bottom: 0; padding: 12px 17px; color: white; background: var(--forest); font-size: 9px; font-weight: 700; letter-spacing: .12em; }
@@ -169,6 +196,7 @@ h2 em { color: var(--green); }
 .visit-details strong, .visit-details small { display: block; line-height: 1.45; }
 .visit-details strong { font-size: 12px; }
 .visit-details small { color: #c3d4c7; font-size: 10px; }
+.visit-details small a { color: #e4edda; text-decoration: underline; text-underline-offset: 3px; }
 .visit-details .button { margin: 6px 0 0 44px; min-height: 42px; }
 .site-footer { color: #d6e0d6; background: var(--deep-forest); }
 .footer-main { min-height: 145px; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
@@ -187,8 +215,10 @@ h2 em { color: var(--green); }
   .primary-nav a { font-size: 11px; }
   .welcome-grid { gap: 45px; }
   .welcome-verse { left: 31%; }
+  .leadership-inner { gap: 35px; }
   .books-grid { grid-template-columns: repeat(4, minmax(0,1fr)); }
   .songs-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .event-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .message-grid { gap: 48px; }
 }
 @media (max-width: 680px) {
@@ -218,6 +248,7 @@ h2 em { color: var(--green); }
   .welcome-image { height: 280px; margin-right: 28px; }
   .image-caption { right: -28px; width: 190px; }
   .welcome-verse { position: relative; left: auto; bottom: auto; width: min(270px, 78%); margin: -7px 0 0 auto; }
+  .leadership-inner { grid-template-columns: 1fr; gap: 24px; }
   .heading-row { align-items: flex-start; flex-direction: column; gap: 15px; margin-bottom: 28px; }
   .heading-aside { max-width: 400px; }
   .gather-grid { grid-template-columns: 1fr; }
@@ -233,6 +264,8 @@ h2 em { color: var(--green); }
   .book-name { font-size: 11px; }
   .songs-grid { grid-template-columns: 1fr; gap: 7px; }
   .song-card { min-height: 65px; }
+  .event-grid, .connection-grid { grid-template-columns: 1fr; }
+  .event-card { min-height: 235px; }
   .message-grid { grid-template-columns: 1fr; gap: 31px; }
   .message-image { height: 270px; }
   .visit-inner { align-items: flex-start; flex-direction: column; gap: 30px; }
